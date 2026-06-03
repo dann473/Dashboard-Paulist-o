@@ -1,0 +1,19 @@
+.chart-size {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chart-size canvas {
+    margin: 0 auto;
+    display: block;
+}
+
+
+.card section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
